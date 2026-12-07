@@ -2,6 +2,7 @@
 # =============================================================================
 # Stage 1: Build
 # Build llama.cpp from source against CUDA 12.2
+# Current version: 1.1.1
 # =============================================================================
 ARG CUDA_VERSION=12.2.0
 ARG UBUNTU_VERSION=22.04
